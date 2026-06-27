@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# Local Claude Code config (machine-specific)
+.claude/settings.local.json
+
+# 3D assets: track only the lightweight bundled model the app loads by default.
+# Heavier/optional models (Xbot.glb, Xbot2.glb, character.fbx, source/, textures/, *.zip)
+# stay local — swap MODEL_URL in src/three/Figure.jsx to use one of them.
+public/models/*
+!public/models/Xbot1.glb
